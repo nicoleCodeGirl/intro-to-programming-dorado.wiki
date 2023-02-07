@@ -1,7 +1,21 @@
-Welcome to the intro-to-programming-dorado wiki!
+HELLO! MY NAME IS NICOLE.
 
-Here's what I have so far for lesson 4-1
+I Just completed the intro to Programming course through "Code the Dream". You can see my code on GitHub here: https://github.com/nicoleCodeGirl/intro-to-programming-dorado
 
-BELOW IS A SCREENSHOT:
+But this is what the completed project looks like:
 
-<img width="1196" alt="Screen Shot 2022-11-18 at 3 06 12 PM" src="https://user-images.githubusercontent.com/106888012/202817806-88337b5b-dde7-42e4-92a3-5cace634178e.png">
+https://drive.google.com/file/d/1SUPZKShlpzkbM9q99YJpCG5RziMAu-tq/view?usp=share_link
+
+And this is my certificate for completing the course:
+
+https://drive.google.com/file/d/1vJ1UrEcR2viiKVzOZffl1D8a5BgkGoAT/view?usp=share_link
+
+Coding is my passion and I hope to be a web developer and/or game developer. If you have a Front-End job I can do, I will put all my heart and passion into getting your website up and running. And if there is something I don't know, I will do everything I can to learn it. I taught myself WordPress while working on the www.mydoshatea.com website for someone. I am persistant and determined to succeed. I will not accept failure. I want to do coding. I love animations, and UX Design. And I love a challenge. 
+
+I am very proud of the work I do. You will be to if you hired me. 
+
+Thank you. 
+
+Nicole Bradley
+
+AKA NicoleCodeGirl
