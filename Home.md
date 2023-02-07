@@ -8,7 +8,8 @@ https://drive.google.com/file/d/1SUPZKShlpzkbM9q99YJpCG5RziMAu-tq/view?usp=share
 
 And this is my certificate for completing the course:
 
-<img src="![Certificate:](https://drive.google.com/file/d/1vJ1UrEcR2viiKVzOZffl1D8a5BgkGoAT/view?usp=share_link)" alt="certificate">
+https://drive.google.com/file/d/1vJ1UrEcR2viiKVzOZffl1D8a5BgkGoAT/view?usp=share_link
+
 
 Coding is my passion and I hope to be a web developer and/or game developer. If you have a Front-End job I can do, I will put all my heart and passion into getting your website up and running. And if there is something I don't know, I will do everything I can to learn it. I taught myself WordPress while working on the www.mydoshatea.com website for someone. I am persistant and determined to succeed. I will not accept failure. I want to do coding. I love animations, and UX Design. And I love a challenge. 
 
