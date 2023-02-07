@@ -6,7 +6,7 @@ But this is what the completed project looks like:
 
 https://drive.google.com/file/d/1SUPZKShlpzkbM9q99YJpCG5RziMAu-tq/view?usp=share_link
 
-And this is my certificate for completing the course:
+And this is a PDF of my certificate for completing the course:
 
 
 https://github.com/nicoleCodeGirl/intro-to-programming-dorado/blob/main/wiki_images/Nicole%20Bradley%20Dorado.pdf
